@@ -6,9 +6,9 @@ let gameLocations = [];
 const roundDisplay = document.getElementById("round-display");
 const scoreDisplay = document.getElementById("score-display");
 const playerRankDisplay = document.getElementById("player-rank-display");
-const cityNameDisplay = document.getElementById("city-name-display");
 const statsGrid = document.getElementById("stats-grid");
 const poolCount = document.getElementById("pool-count");
+const continentDisplay = document.getElementById("continent-display");
 
 const scoreSlider = document.getElementById("score-slider");
 const sliderValue = document.getElementById("slider-value");
@@ -32,18 +32,21 @@ function loadRound() {
   const place = gameLocations[currentRound];
   roundDisplay.textContent = `Round: ${currentRound + 1} / ${gameLocations.length}`;
   poolCount.textContent = String(locationsData.length);
-  cityNameDisplay.textContent = getCityName(place);
 
   if (!place.stats) {
-    throw new Error(`Missing city statistics: ${place.name}`);
+    throw new Error("Missing statistics for a mystery profile");
   }
+  if (!place.continent) {
+    throw new Error("Missing region for a mystery profile");
+  }
+  continentDisplay.textContent = `Region: ${place.continent}`;
 
   const statCards = [
-    { icon: "◉", label: "Air Quality (Avg AQI)", value: `${Math.round(place.stats.aqi)} AQI (${getAqiDescription(place.stats.aqi)})` },
-    { icon: "↗", label: "Life Expectancy", value: `${place.stats.lifeExpectancy.toFixed(1)} yrs` },
-    { icon: "▦", label: "Green Space / Person", value: `${Math.round(place.stats.greenSpace)} m²` },
-    { icon: "$", label: "Cost of Living (Rent % of Income)", value: `${Math.round(place.stats.costOfLiving)}% of income` },
-    { icon: "⚠", label: "Major Hazards (Last 50 Yrs)", value: `${place.stats.hazards} ${place.stats.hazards === 1 ? "event" : "events"}` }
+    { icon: "◉", label: "Air Quality (Avg AQI)", value: place.stats.aqi },
+    { icon: "↗", label: "Life Expectancy", value: place.stats.lifeExpectancy },
+    { icon: "▦", label: "Green Space / Person", value: place.stats.greenSpace },
+    { icon: "$", label: "Cost of Living (Rent % of Income)", value: place.stats.costOfLiving },
+    { icon: "⚠", label: "Major Hazards", value: place.stats.hazards }
   ];
 
   statsGrid.replaceChildren();
@@ -76,18 +79,8 @@ function loadRound() {
   // Reset inputs
   scoreSlider.value = 50;
   sliderValue.textContent = "50";
-  document.getElementById("global-rank-display").textContent = "";
   guessPanel.classList.remove("hidden");
   resultPanel.classList.add("hidden");
-}
-
-function getAqiDescription(aqi) {
-  if (aqi <= 50) return "Good";
-  if (aqi <= 100) return "Moderate";
-  if (aqi <= 150) return "Unhealthy for sensitive groups";
-  if (aqi <= 200) return "Unhealthy";
-  if (aqi <= 300) return "Very unhealthy";
-  return "Hazardous";
 }
 
 // Award points based only on score accuracy.
@@ -96,19 +89,13 @@ submitBtn.addEventListener("click", () => {
   const userScoreGuess = parseInt(scoreSlider.value, 10);
   const difference = Math.abs(place.actualScore - userScoreGuess);
   const roundPoints = Math.max(0, 1000 - difference * 15);
-  const rankMatch = place.name.match(/\(Rank #(\d+)\)$/);
-  if (!rankMatch) {
-    throw new Error(`Missing global rank in location name: ${place.name}`);
-  }
   totalScore += roundPoints;
 
   // Update UI
   scoreDisplay.textContent = `Total Score: ${totalScore}`;
   playerRankDisplay.textContent = getPlayerRank(totalScore);
-  document.getElementById("actual-place-name").textContent = getCityName(place);
   document.getElementById("user-guess-display").textContent = `${userScoreGuess}/100`;
   document.getElementById("actual-score-display").textContent = `${place.actualScore}/100`;
-  document.getElementById("global-rank-display").textContent = `#${rankMatch[1]} / 173`;
   document.getElementById("round-points-display").textContent = `+${roundPoints}`;
 
   document.getElementById("geo-explanation").textContent = place.explanation;
@@ -151,10 +138,6 @@ function getPlayerRank(score) {
   return "Novice";
 }
 
-function getCityName(place) {
-  return place.name.replace(/\s+\(Rank #\d+\)$/, "");
-}
-
 function fisherYatesShuffle(locations) {
   const shuffledLocations = [...locations];
   for (let index = shuffledLocations.length - 1; index > 0; index--) {
@@ -166,16 +149,7 @@ function fisherYatesShuffle(locations) {
 }
 
 function shuffleLocations() {
-  const highScoring = fisherYatesShuffle(
-    locationsData.filter(location => location.actualScore >= 80)
-  ).slice(0, 2);
-  const midTier = fisherYatesShuffle(
-    locationsData.filter(location => location.actualScore >= 60 && location.actualScore < 80)
-  ).slice(0, 2);
-  const lowScoring = fisherYatesShuffle(
-    locationsData.filter(location => location.actualScore < 60)
-  ).slice(0, 1);
-  return fisherYatesShuffle([...highScoring, ...midTier, ...lowScoring]);
+  return fisherYatesShuffle(locationsData).slice(0, 5);
 }
 
 function startNewGame() {
