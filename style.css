@@ -202,32 +202,58 @@ h2 {
   letter-spacing: .75px;
 }
 
-.clues-list {
+.stats-grid {
   display: grid;
-  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
   margin: 19px 0 0;
-  padding: 0;
-  list-style: none;
 }
 
-.clues-list li {
-  position: relative;
-  padding-left: 22px;
-  color: #5c748d;
-  font-size: 12px;
-  line-height: 1.65;
+.city-stat {
+  min-width: 0;
+  min-height: 91px;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  align-content: center;
+  align-items: start;
+  column-gap: 10px;
+  padding: 13px;
+  border: 1px solid #e1edf8;
+  border-radius: 11px;
+  background: linear-gradient(145deg, #fbfdff, #f3f8ff);
+  transition: border-color .16s ease, transform .16s ease, box-shadow .16s ease;
 }
 
-.clues-list li::before {
-  position: absolute;
-  top: 7px;
-  left: 1px;
-  width: 8px;
-  height: 8px;
-  border: 2px solid #77afe7;
-  border-radius: 50%;
-  background: #f4faff;
-  content: "";
+.city-stat:hover {
+  transform: translateY(-1px);
+  border-color: #c9def3;
+  box-shadow: 0 5px 13px rgb(34 79 126 / 6%);
+}
+
+.city-stat:last-child { grid-column: 1 / -1; }
+.city-stat-icon {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #e8f3ff;
+  color: #397fc5;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.city-stat-copy { min-width: 0; }
+.city-stat-label { display: block; color: #7890a6; font-size: 9px; line-height: 1.45; }
+.city-stat-value {
+  display: block;
+  margin-top: 5px;
+  color: #234766;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
 }
 
 .game-panel { padding: 24px 25px; }
@@ -420,6 +446,11 @@ h2 {
   h1 { font-size: 39px; letter-spacing: -1.8px; }
   .intro-copy { font-size: 12px; }
   .city-card-content, .game-panel { padding-right: 18px; padding-left: 18px; }
+  .stats-grid { gap: 8px; }
+  .city-stat { min-height: 86px; grid-template-columns: 26px minmax(0, 1fr); column-gap: 8px; padding: 10px; }
+  .city-stat-icon { width: 26px; height: 26px; font-size: 13px; }
+  .city-stat-label { font-size: 8px; }
+  .city-stat-value { font-size: 12px; }
   .comparison-grid { gap: 6px; }
   .stat-box { padding: 9px 7px; }
   .stat-box span { font-size: 8px; }

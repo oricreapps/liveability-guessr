@@ -7,7 +7,7 @@ const roundDisplay = document.getElementById("round-display");
 const scoreDisplay = document.getElementById("score-display");
 const playerRankDisplay = document.getElementById("player-rank-display");
 const cityNameDisplay = document.getElementById("city-name-display");
-const cluesList = document.getElementById("clues-list");
+const statsGrid = document.getElementById("stats-grid");
 const poolCount = document.getElementById("pool-count");
 
 const scoreSlider = document.getElementById("score-slider");
@@ -34,12 +34,43 @@ function loadRound() {
   poolCount.textContent = String(locationsData.length);
   cityNameDisplay.textContent = getCityName(place);
 
-  // Populate clues
-  cluesList.innerHTML = "";
-  place.clues.forEach(clue => {
-    const li = document.createElement("li");
-    li.textContent = clue;
-    cluesList.appendChild(li);
+  if (!place.stats) {
+    throw new Error(`Missing city statistics: ${place.name}`);
+  }
+
+  const statCards = [
+    { icon: "◉", label: "Air Quality (Avg AQI)", value: `${Math.round(place.stats.aqi)} AQI (${getAqiDescription(place.stats.aqi)})` },
+    { icon: "↗", label: "Life Expectancy", value: `${place.stats.lifeExpectancy.toFixed(1)} yrs` },
+    { icon: "▦", label: "Green Space / Person", value: `${Math.round(place.stats.greenSpace)} m²` },
+    { icon: "$", label: "Cost of Living (Rent % of Income)", value: `${Math.round(place.stats.costOfLiving)}% of income` },
+    { icon: "⚠", label: "Major Hazards (Last 50 Yrs)", value: `${place.stats.hazards} ${place.stats.hazards === 1 ? "event" : "events"}` }
+  ];
+
+  statsGrid.replaceChildren();
+  statCards.forEach(stat => {
+    const card = document.createElement("div");
+    card.className = "city-stat";
+    card.setAttribute("role", "listitem");
+
+    const icon = document.createElement("span");
+    icon.className = "city-stat-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = stat.icon;
+
+    const copy = document.createElement("span");
+    copy.className = "city-stat-copy";
+
+    const label = document.createElement("span");
+    label.className = "city-stat-label";
+    label.textContent = stat.label;
+
+    const value = document.createElement("strong");
+    value.className = "city-stat-value";
+    value.textContent = stat.value;
+
+    copy.append(label, value);
+    card.append(icon, copy);
+    statsGrid.appendChild(card);
   });
 
   // Reset inputs
@@ -48,6 +79,15 @@ function loadRound() {
   document.getElementById("global-rank-display").textContent = "";
   guessPanel.classList.remove("hidden");
   resultPanel.classList.add("hidden");
+}
+
+function getAqiDescription(aqi) {
+  if (aqi <= 50) return "Good";
+  if (aqi <= 100) return "Moderate";
+  if (aqi <= 150) return "Unhealthy for sensitive groups";
+  if (aqi <= 200) return "Unhealthy";
+  if (aqi <= 300) return "Very unhealthy";
+  return "Hazardous";
 }
 
 // Award points based only on score accuracy.

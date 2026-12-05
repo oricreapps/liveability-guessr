@@ -576,3 +576,63 @@ const locationsData = [
     explanation: "The river and delta connect the region to a broad network of inland waterways and coastal ports. Low elevation, dense development, and intense monsoon rainfall create ongoing flood and typhoon risks."
   }
 ];
+
+// Illustrative gameplay estimates, not official city statistics.
+const statsByCity = {
+  "Copenhagen, Denmark": { aqi: 22, lifeExpectancy: 82.5, greenSpace: 35, costOfLiving: 30, hazards: 2 },
+  "Vienna, Austria": { aqi: 28, lifeExpectancy: 82.0, greenSpace: 120, costOfLiving: 28, hazards: 1 },
+  "Melbourne, Australia": { aqi: 28, lifeExpectancy: 83.0, greenSpace: 24, costOfLiving: 29, hazards: 5 },
+  "Sydney, Australia": { aqi: 32, lifeExpectancy: 83.5, greenSpace: 40, costOfLiving: 33, hazards: 6 },
+  "Zurich, Switzerland": { aqi: 24, lifeExpectancy: 84.0, greenSpace: 40, costOfLiving: 31, hazards: 2 },
+  "Geneva, Switzerland": { aqi: 26, lifeExpectancy: 83.5, greenSpace: 35, costOfLiving: 34, hazards: 2 },
+  "Osaka, Japan": { aqi: 35, lifeExpectancy: 84.0, greenSpace: 10, costOfLiving: 35, hazards: 4 },
+  "Adelaide, Australia": { aqi: 24, lifeExpectancy: 83.0, greenSpace: 19, costOfLiving: 30, hazards: 5 },
+  "Vancouver, Canada": { aqi: 25, lifeExpectancy: 82.0, greenSpace: 29, costOfLiving: 39, hazards: 4 },
+  "Tokyo, Japan": { aqi: 32, lifeExpectancy: 84.0, greenSpace: 7, costOfLiving: 34, hazards: 5 },
+  "Tehran, Iran": { aqi: 95, lifeExpectancy: 76.5, greenSpace: 8, costOfLiving: 45, hazards: 4 },
+  "Harare, Zimbabwe": { aqi: 35, lifeExpectancy: 62.0, greenSpace: 12, costOfLiving: 38, hazards: 3 },
+  "Kyiv, Ukraine": { aqi: 40, lifeExpectancy: 72.0, greenSpace: 16, costOfLiving: 40, hazards: 5 },
+  "Port Moresby, Papua New Guinea": { aqi: 28, lifeExpectancy: 66.0, greenSpace: 8, costOfLiving: 50, hazards: 6 },
+  "Lagos, Nigeria": { aqi: 90, lifeExpectancy: 55.0, greenSpace: 5, costOfLiving: 60, hazards: 8 },
+  "Algiers, Algeria": { aqi: 55, lifeExpectancy: 77.0, greenSpace: 6, costOfLiving: 42, hazards: 4 },
+  "Karachi, Pakistan": { aqi: 100, lifeExpectancy: 67.0, greenSpace: 5, costOfLiving: 55, hazards: 8 },
+  "Dhaka, Bangladesh": { aqi: 110, lifeExpectancy: 74.0, greenSpace: 5, costOfLiving: 58, hazards: 8 },
+  "Tripoli, Libya": { aqi: 60, lifeExpectancy: 74.0, greenSpace: 5, costOfLiving: 45, hazards: 5 },
+  "Damascus, Syria": { aqi: 85, lifeExpectancy: 75.0, greenSpace: 4, costOfLiving: 50, hazards: 7 },
+  "Muscat, Oman": { aqi: 55, lifeExpectancy: 79.0, greenSpace: 15, costOfLiving: 35, hazards: 4 },
+  "Kuwait City, Kuwait": { aqi: 80, lifeExpectancy: 79.0, greenSpace: 12, costOfLiving: 35, hazards: 3 },
+  "Amman, Jordan": { aqi: 55, lifeExpectancy: 75.0, greenSpace: 12, costOfLiving: 35, hazards: 3 },
+  "Manama, Bahrain": { aqi: 70, lifeExpectancy: 79.0, greenSpace: 12, costOfLiving: 38, hazards: 3 },
+  "Doha, Qatar": { aqi: 75, lifeExpectancy: 80.0, greenSpace: 14, costOfLiving: 35, hazards: 3 },
+  "Auckland, New Zealand": { aqi: 20, lifeExpectancy: 82.0, greenSpace: 44, costOfLiving: 31, hazards: 4 },
+  "Luxembourg, Luxembourg": { aqi: 25, lifeExpectancy: 82.5, greenSpace: 80, costOfLiving: 27, hazards: 1 },
+  "Budapest, Hungary": { aqi: 35, lifeExpectancy: 76.0, greenSpace: 25, costOfLiving: 33, hazards: 2 },
+  "Portland, US": { aqi: 30, lifeExpectancy: 79.0, greenSpace: 40, costOfLiving: 35, hazards: 3 },
+  "Abu Dhabi, UAE": { aqi: 65, lifeExpectancy: 78.0, greenSpace: 15, costOfLiving: 32, hazards: 4 },
+  "Dubai, UAE": { aqi: 80, lifeExpectancy: 79.0, greenSpace: 13, costOfLiving: 40, hazards: 4 },
+  "Saipan, US": { aqi: 20, lifeExpectancy: 76.0, greenSpace: 55, costOfLiving: 35, hazards: 6 },
+  "San Juan, Puerto Rico": { aqi: 35, lifeExpectancy: 80.0, greenSpace: 25, costOfLiving: 36, hazards: 7 },
+  "Athens, Greece": { aqi: 45, lifeExpectancy: 81.0, greenSpace: 20, costOfLiving: 34, hazards: 4 },
+  "Fuzhou, China": { aqi: 40, lifeExpectancy: 80.0, greenSpace: 18, costOfLiving: 35, hazards: 4 },
+  "Lisbon, Portugal": { aqi: 25, lifeExpectancy: 82.0, greenSpace: 35, costOfLiving: 32, hazards: 3 },
+  "Wuxi, China": { aqi: 60, lifeExpectancy: 78.0, greenSpace: 25, costOfLiving: 35, hazards: 4 },
+  "Nanjing, China": { aqi: 55, lifeExpectancy: 79.0, greenSpace: 22, costOfLiving: 36, hazards: 4 },
+  "Zhuhai, China": { aqi: 35, lifeExpectancy: 80.0, greenSpace: 40, costOfLiving: 35, hazards: 4 },
+  "Qingdao, China": { aqi: 45, lifeExpectancy: 79.0, greenSpace: 30, costOfLiving: 34, hazards: 4 },
+  "New York, US": { aqi: 45, lifeExpectancy: 82.0, greenSpace: 25, costOfLiving: 48, hazards: 3 },
+  "Shenyang, China": { aqi: 65, lifeExpectancy: 75.0, greenSpace: 15, costOfLiving: 30, hazards: 5 },
+  "Dalian, China": { aqi: 45, lifeExpectancy: 78.0, greenSpace: 30, costOfLiving: 32, hazards: 4 },
+  "Xi'an, China": { aqi: 75, lifeExpectancy: 77.0, greenSpace: 13, costOfLiving: 35, hazards: 4 },
+  "Johannesburg, South Africa": { aqi: 55, lifeExpectancy: 66.0, greenSpace: 11, costOfLiving: 45, hazards: 5 },
+  "Rio de Janeiro, Brazil": { aqi: 35, lifeExpectancy: 76.0, greenSpace: 50, costOfLiving: 35, hazards: 5 },
+  "Chongqing, China": { aqi: 80, lifeExpectancy: 77.0, greenSpace: 8, costOfLiving: 35, hazards: 4 },
+  "Guangzhou, China": { aqi: 55, lifeExpectancy: 80.0, greenSpace: 12, costOfLiving: 40, hazards: 5 }
+};
+
+locationsData.forEach(place => {
+  const cityName = place.name.replace(/\s+\(Rank #\d+\)$/, "");
+  place.stats = statsByCity[cityName];
+  if (!place.stats) {
+    throw new Error(`Missing illustrative statistics: ${cityName}`);
+  }
+});
