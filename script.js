@@ -79,12 +79,17 @@ function loadRound() {
   // Reset inputs
   scoreSlider.value = 50;
   sliderValue.textContent = "50";
+  submitBtn.disabled = false;
+  nextBtn.disabled = false;
   guessPanel.classList.remove("hidden");
   resultPanel.classList.add("hidden");
 }
 
 // Award points based only on score accuracy.
 submitBtn.addEventListener("click", () => {
+  if (submitBtn.disabled) return;
+  submitBtn.disabled = true;
+
   const place = gameLocations[currentRound];
   const userScoreGuess = parseInt(scoreSlider.value, 10);
   const difference = Math.abs(place.actualScore - userScoreGuess);
@@ -110,6 +115,9 @@ submitBtn.addEventListener("click", () => {
 
 // Move to next round or end screen
 nextBtn.addEventListener("click", () => {
+  if (nextBtn.disabled) return;
+  nextBtn.disabled = true;
+
   currentRound++;
   if (currentRound < gameLocations.length) {
     loadRound();
