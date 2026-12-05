@@ -25,9 +25,9 @@
     <section class="game-screen" id="game-screen">
       <div class="page-heading">
         <div>
-          <p class="eyebrow">A WORLD OF CLUES, ONE CITY AT A TIME</p>
+          <p class="eyebrow">A WORLD OF MYSTERY, ONE PROFILE AT A TIME</p>
           <h1>Could you live <span>here?</span></h1>
-          <p class="intro-copy">Read the clues, trust your instincts, and see how well you know what makes a city thrive.</p>
+          <p class="intro-copy">Study five indicators, make your best estimate, and see how well you read a place.</p>
         </div>
         <div class="score-summary">
           <div class="score-pill" aria-live="polite">
@@ -47,10 +47,10 @@
             <div class="section-heading">
               <div>
                 <p class="eyebrow">GATHER THE EVIDENCE</p>
-                <h2 class="city-name" id="city-name-display"></h2>
+                <h2 class="profile-label">MYSTERY URBAN PROFILE</h2>
                 <h3 class="clue-heading">City snapshot</h3>
               </div>
-              <span class="clue-count"><span id="pool-count">0</span> CITIES</span>
+              <span class="database-badge"><span id="pool-count">0</span> PROFILES</span>
             </div>
             <div id="stats-grid" class="stats-grid" role="list" aria-label="City statistics"></div>
           </div>
@@ -66,6 +66,10 @@
           </div>
 
           <div id="guess-panel" class="panel">
+            <div class="region-badge" aria-live="polite">
+              <span class="region-icon" aria-hidden="true">⌖</span>
+              <span id="continent-display">Region: --</span>
+            </div>
             <div class="score-question">
               <label for="score-slider">How liveable is this place?</label>
               <output id="slider-value" for="score-slider">50</output>
@@ -84,17 +88,16 @@
               <span class="result-check" aria-hidden="true">✓</span>
               <div>
                 <p class="eyebrow">THE REVEAL</p>
-                <h2 id="actual-place-name"></h2>
+                <h2>Profile results</h2>
               </div>
-              <strong class="round-points" id="round-points-display"></strong>
             </div>
             <div class="comparison-grid">
-              <div class="stat-box"><span>Your estimate</span><strong id="user-guess-display"></strong></div>
-              <div class="stat-box"><span>Liveability score</span><strong id="actual-score-display"></strong></div>
-              <div class="stat-box"><span>Global rank</span><strong id="global-rank-display"></strong></div>
+              <div class="stat-box"><span>Your Guess</span><strong id="user-guess-display"></strong></div>
+              <div class="stat-box"><span>Actual Livability Score</span><strong id="actual-score-display"></strong></div>
+              <div class="stat-box"><span>Points Earned</span><strong id="round-points-display"></strong></div>
             </div>
             <div class="explanation">
-              <p class="eyebrow">WHY IT SCORES THIS WAY</p>
+              <p class="eyebrow">GEOGRAPHIC ANALYSIS</p>
               <p id="geo-explanation"></p>
             </div>
             <button class="btn primary" id="next-btn" type="button">
@@ -103,7 +106,7 @@
           </div>
         </section>
       </div>
-      <p class="page-note"><span class="note-mark" aria-hidden="true">i</span> City statistics are illustrative estimates; scores are a simplified game index, not official rankings.</p>
+      <p class="page-note"><span class="note-mark" aria-hidden="true">i</span> Profile statistics are illustrative estimates; scores are a simplified game index.</p>
     </section>
 
     <section id="end-screen" class="end-screen hidden" aria-live="polite">
