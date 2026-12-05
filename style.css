@@ -189,10 +189,10 @@ h2 {
   letter-spacing: -.55px;
 }
 
-.city-name { font-size: 24px; letter-spacing: -.7px; }
+.profile-label { margin-top: 8px; color: #355875; font-size: 16px; letter-spacing: .8px; }
 .clue-heading { margin: 4px 0 0; color: #5c748d; font-size: 13px; font-weight: 600; }
 
-.clue-count {
+.database-badge {
   padding: 6px 9px;
   border-radius: 99px;
   background: #eff6ff;
@@ -272,6 +272,31 @@ h2 {
 }
 
 .panel { padding-top: 21px; }
+.region-badge {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+  padding: 11px 13px;
+  border: 1px solid #dceafb;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #f3f8ff, #f8fbff);
+  color: #385e80;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.region-icon {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #e4f0ff;
+  color: #2878df;
+  font-size: 16px;
+}
+
 .score-question { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .score-question label, .factor-label { color: #385875; font-size: 12px; font-weight: 650; }
 
@@ -364,13 +389,6 @@ h2 {
   background: #e7f3ff;
   color: #2476d2;
   font-weight: 800;
-}
-
-.round-points {
-  margin-left: auto;
-  color: #2878d7;
-  font-size: 19px;
-  font-variant-numeric: tabular-nums;
 }
 
 .comparison-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 18px 0 12px; }
