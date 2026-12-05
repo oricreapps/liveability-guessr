@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf3ff">
+  <title>Liveability Guessr</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="locations.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-container">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Liveability Guessr home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span>liveability<span class="brand-light">guessr</span></span>
+      </a>
+      <div class="stats-bar">
+        <span class="live-indicator" aria-hidden="true"></span>
+        <span id="round-display" aria-live="polite">Round 1</span>
+      </div>
+    </header>
+
+    <section class="game-screen" id="game-screen">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">A WORLD OF CLUES, ONE CITY AT A TIME</p>
+          <h1>Could you live <span>here?</span></h1>
+          <p class="intro-copy">Read the clues, trust your instincts, and see how well you know what makes a city thrive.</p>
+        </div>
+        <div class="score-summary">
+          <div class="score-pill" aria-live="polite">
+            <span class="score-star" aria-hidden="true">✦</span>
+            <span id="score-display">Total Score: 0</span>
+          </div>
+          <div class="rank-pill" aria-live="polite">
+            <span class="rank-label">RANK</span>
+            <strong id="player-rank-display">Novice</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-grid">
+        <article class="city-card">
+          <div class="city-card-content">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">GATHER THE EVIDENCE</p>
+                <h2 class="city-name" id="city-name-display"></h2>
+                <h3 class="clue-heading">Read the clues</h3>
+              </div>
+              <span class="clue-count"><span id="pool-count">0</span> CITIES</span>
+            </div>
+            <ul id="clues-list" class="clues-list"></ul>
+          </div>
+        </article>
+
+        <section class="game-panel" aria-label="Make your liveability guess">
+          <div class="panel-top">
+            <span class="panel-icon" aria-hidden="true">✦</span>
+            <div>
+              <p class="eyebrow">YOUR BEST ESTIMATE</p>
+              <h2>Make your guess</h2>
+            </div>
+          </div>
+
+          <div id="guess-panel" class="panel">
+            <div class="score-question">
+              <label for="score-slider">How liveable is this place?</label>
+              <output id="slider-value" for="score-slider">50</output>
+            </div>
+            <input id="score-slider" type="range" min="0" max="100" value="50" aria-label="Estimated liveability score">
+            <div class="scale-labels"><span>Needs work</span><span>Excellent</span></div>
+
+            <p class="helper-copy">Earn up to 1,000 points for a precise estimate. The closer you are, the higher your score.</p>
+            <button class="btn primary" id="submit-btn" type="button">
+              <span>Lock in my guess</span><span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div id="result-panel" class="result-panel hidden">
+            <div class="result-heading">
+              <span class="result-check" aria-hidden="true">✓</span>
+              <div>
+                <p class="eyebrow">THE REVEAL</p>
+                <h2 id="actual-place-name"></h2>
+              </div>
+              <strong class="round-points" id="round-points-display"></strong>
+            </div>
+            <div class="comparison-grid">
+              <div class="stat-box"><span>Your estimate</span><strong id="user-guess-display"></strong></div>
+              <div class="stat-box"><span>Liveability score</span><strong id="actual-score-display"></strong></div>
+              <div class="stat-box"><span>Global rank</span><strong id="global-rank-display"></strong></div>
+            </div>
+            <div class="explanation">
+              <p class="eyebrow">WHY IT SCORES THIS WAY</p>
+              <p id="geo-explanation"></p>
+            </div>
+            <button class="btn primary" id="next-btn" type="button">
+              <span>Next location</span><span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+      </div>
+      <p class="page-note"><span class="note-mark" aria-hidden="true">i</span> Scores are a simplified game index inspired by the clues, not official city rankings.</p>
+    </section>
+
+    <section id="end-screen" class="end-screen hidden" aria-live="polite">
+      <div class="end-mark" aria-hidden="true">✦</div>
+      <p class="eyebrow">FIELD NOTES COMPLETE</p>
+      <h1>Nice work, <span>city scout.</span></h1>
+      <p class="final-score-text">Your final score</p>
+      <strong class="final-score" id="final-score">0</strong>
+      <p class="eyebrow final-rank-label">FINAL PLAYER RANK</p>
+      <strong class="final-rank" id="final-rank">Novice</strong>
+      <p class="rank-message" id="rank-message"></p>
+      <button class="btn primary restart-btn" id="restart-btn" type="button">Play again <span aria-hidden="true">↻</span></button>
+    </section>
+
+    <footer class="site-footer">
+      <span>LIVEABILITY GUESSR</span>
+      <span>EXPLORE WHAT MAKES A PLACE FEEL LIKE HOME</span>
+    </footer>
+  </main>
+</body>
+</html>
