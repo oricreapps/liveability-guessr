@@ -53,13 +53,18 @@ function loadRound() {
   if (!place.continent) {
     throw new Error("Missing region for a mystery profile");
   }
+  const mainSport = mainSportByCountry[place.country];
+  if (!mainSport) {
+    throw new Error(`Missing main sport for ${place.country}`);
+  }
 
   const statCards = [
     { icon: "◉", label: "Air Quality (Avg AQI)", value: place.stats.aqi },
     { icon: "↗", label: "Life Expectancy", value: place.stats.lifeExpectancy },
     { icon: "▦", label: "Green Space / Person", value: place.stats.greenSpace },
     { icon: "$", label: "Cost of Living (Rent % of Income)", value: place.stats.costOfLiving },
-    { icon: "⚠", label: "Major Hazards", value: place.stats.hazards }
+    { icon: "⚠", label: "Major Hazards", value: place.stats.hazards },
+    { icon: "🏆", label: "Main Sport (estimated)", value: mainSport }
   ];
 
   statsGrid.replaceChildren();
@@ -115,9 +120,9 @@ submitBtn.addEventListener("click", () => {
   const place = gameLocations[currentRound];
   const userScoreGuess = parseInt(scoreSlider.value, 10);
   const difference = Math.abs(place.actualScore - userScoreGuess);
-  const liveabilityPoints = Math.max(0, Math.round(500 - difference * 7.5));
+  const liveabilityPoints = Math.max(0, 800 - difference * 12);
   const countryPoints =
-    userCountryGuess.toLowerCase() === place.country.toLowerCase() ? 500 : 0;
+    userCountryGuess.toLowerCase() === place.country.toLowerCase() ? 200 : 0;
   const roundPoints = liveabilityPoints + countryPoints;
   totalScore += roundPoints;
 
@@ -133,7 +138,7 @@ submitBtn.addEventListener("click", () => {
   document.getElementById("round-points-display").textContent = `+${roundPoints}`;
 
   document.getElementById("geo-explanation").textContent =
-    `${place.explanation} Points: ${liveabilityPoints}/500 for liveability and ${countryPoints}/500 for country.`;
+    `${place.explanation} Points: ${liveabilityPoints}/800 for liveability and ${countryPoints}/200 for country.`;
 
   guessPanel.classList.add("hidden");
   resultPanel.classList.remove("hidden");
