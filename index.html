@@ -78,12 +78,18 @@
             <div class="scale-labels"><span>Needs work</span><span>Excellent</span></div>
 
             <div class="country-question">
-              <label for="country-guess">Which country is this profile from?</label>
-              <input id="country-guess" type="search" list="country-options" placeholder="Search countries..." autocomplete="off" required>
+              <div class="country-question-heading">
+                <label for="country-guess">Guess the country</label>
+                <span class="country-hint">70 countries</span>
+              </div>
+              <div class="country-input-wrap">
+                <span class="country-search-icon" aria-hidden="true"></span>
+                <input id="country-guess" type="search" list="country-options" placeholder="Search by country name" autocomplete="off" required>
+              </div>
               <datalist id="country-options"></datalist>
             </div>
 
-            <p class="helper-copy">Earn up to 500 points for your liveability estimate and 500 for an exact country match (case-insensitive).</p>
+            <p class="helper-copy">Up to 500 points for each guess. Country matches ignore capitalization.</p>
             <button class="btn primary" id="submit-btn" type="button">
               <span>Lock in my guess</span><span aria-hidden="true">→</span>
             </button>
