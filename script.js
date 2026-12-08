@@ -129,6 +129,8 @@ submitBtn.addEventListener("click", () => {
   document.getElementById("user-guess-display").textContent = `${userScoreGuess}/100`;
   document.getElementById("country-guess-display").textContent =
     `${userCountryGuess} → ${place.country}`;
+  countryGuessInput.value = "";
+  countryGuessInput.blur();
   document.getElementById("actual-score-display").textContent = `${place.actualScore}/100`;
   document.getElementById("round-points-display").textContent = `+${roundPoints}`;
 
