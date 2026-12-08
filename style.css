@@ -308,18 +308,11 @@ h2 {
 }
 .country-question-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .country-question label { color: #385875; font-size: 12px; font-weight: 700; }
-.country-hint {
-  padding: 4px 8px;
-  border-radius: 99px;
-  background: #f0f6fd;
-  color: #7891aa;
-  font-size: 9px;
-  font-weight: 650;
-}
 .country-input-wrap {
   position: relative;
   display: flex;
   align-items: center;
+  width: 100%;
   min-height: 46px;
   border: 1px solid #d8e6f4;
   border-radius: 10px;
@@ -327,6 +320,7 @@ h2 {
   box-shadow: 0 2px 5px rgb(34 79 126 / 3%);
   transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
 }
+.country-input-wrap:hover { border-color: #b7cfe7; }
 .country-input-wrap:focus-within {
   border-color: #7eb3e9;
   background: #ffffff;
@@ -337,7 +331,7 @@ h2 {
   left: 15px;
   width: 14px;
   height: 14px;
-  border: 2px solid #8da7c0;
+  border: 2px solid #5f91c1;
   border-radius: 50%;
   pointer-events: none;
 }
@@ -348,14 +342,14 @@ h2 {
   width: 6px;
   height: 2px;
   border-radius: 2px;
-  background: #8da7c0;
+  background: #5f91c1;
   content: "";
   transform: rotate(45deg);
 }
 #country-guess {
   width: 100%;
   min-width: 0;
-  min-height: 44px;
+  min-height: 46px;
   padding: 0 14px 0 42px;
   border: 0;
   border-radius: 10px;
@@ -365,9 +359,6 @@ h2 {
   font-size: 13px;
 }
 #country-guess::placeholder { color: #91a4b8; }
-#country-guess:focus-visible {
-  outline: 0;
-}
 
 #slider-value {
   min-width: 42px;
