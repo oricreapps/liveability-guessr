@@ -299,6 +299,22 @@ h2 {
 
 .score-question { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .score-question label, .factor-label { color: #385875; font-size: 12px; font-weight: 650; }
+.country-question { display: grid; gap: 8px; margin-top: 21px; }
+.country-question label { color: #385875; font-size: 12px; font-weight: 650; }
+#country-guess {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d6e5f4;
+  border-radius: 8px;
+  background: #fbfdff;
+  color: var(--ink);
+  font-size: 12px;
+}
+#country-guess:focus-visible {
+  outline: 3px solid #94c6f5;
+  outline-offset: 2px;
+}
 
 #slider-value {
   min-width: 42px;
@@ -391,7 +407,7 @@ h2 {
   font-weight: 800;
 }
 
-.comparison-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 18px 0 12px; }
+.comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px 0 12px; }
 .stat-box { min-width: 0; padding: 12px; border: 1px solid #e1edf8; border-radius: 9px; background: #f7fbff; }
 .stat-box span { display: block; color: #8297aa; font-size: 9px; }
 .stat-box strong { display: block; margin-top: 5px; color: #234766; font-size: 17px; overflow-wrap: anywhere; }

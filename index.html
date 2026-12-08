@@ -27,7 +27,7 @@
         <div>
           <p class="eyebrow">A WORLD OF MYSTERY, ONE PROFILE AT A TIME</p>
           <h1>Could you live <span>here?</span></h1>
-          <p class="intro-copy">Study five indicators, make your best estimate, and see how well you read a place.</p>
+          <p class="intro-copy">Study five indicators, estimate the liveability score, and guess the country.</p>
         </div>
         <div class="score-summary">
           <div class="score-pill" aria-live="polite">
@@ -77,7 +77,13 @@
             <input id="score-slider" type="range" min="0" max="100" value="50" aria-label="Estimated liveability score">
             <div class="scale-labels"><span>Needs work</span><span>Excellent</span></div>
 
-            <p class="helper-copy">Earn up to 1,000 points for a precise estimate. The closer you are, the higher your score.</p>
+            <div class="country-question">
+              <label for="country-guess">Which country is this profile from?</label>
+              <input id="country-guess" type="search" list="country-options" placeholder="Search countries..." autocomplete="off" required>
+              <datalist id="country-options"></datalist>
+            </div>
+
+            <p class="helper-copy">Earn up to 500 points for your liveability estimate and 500 for an exact country match (case-insensitive).</p>
             <button class="btn primary" id="submit-btn" type="button">
               <span>Lock in my guess</span><span aria-hidden="true">→</span>
             </button>
@@ -92,9 +98,10 @@
               </div>
             </div>
             <div class="comparison-grid">
-              <div class="stat-box"><span>Your Guess</span><strong id="user-guess-display"></strong></div>
+              <div class="stat-box"><span>Your Liveability Guess</span><strong id="user-guess-display"></strong></div>
+              <div class="stat-box"><span>Your Country Guess → Answer</span><strong id="country-guess-display"></strong></div>
               <div class="stat-box"><span>Actual Livability Score</span><strong id="actual-score-display"></strong></div>
-              <div class="stat-box"><span>Points Earned</span><strong id="round-points-display"></strong></div>
+              <div class="stat-box"><span>Points Earned (of 1,000)</span><strong id="round-points-display"></strong></div>
             </div>
             <div class="explanation">
               <p class="eyebrow">GEOGRAPHIC ANALYSIS</p>
@@ -106,7 +113,7 @@
           </div>
         </section>
       </div>
-      <p class="page-note"><span class="note-mark" aria-hidden="true">i</span> Profile statistics are illustrative estimates; scores are a simplified game index.</p>
+      <p class="page-note"><span class="note-mark" aria-hidden="true">i</span> Profile statistics and country matches are illustrative estimates; scores are a simplified game index.</p>
     </section>
 
     <section id="end-screen" class="end-screen hidden" aria-live="polite">

@@ -1,6 +1,7 @@
 const locationsData = [
   {
     continent: "Europe",
+    country: "Switzerland",
     actualScore: 98,
     stats: {
       aqi: "9 AQI (Good)",
@@ -13,6 +14,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Norway",
     actualScore: 95,
     stats: {
       aqi: "19 AQI (Good)",
@@ -25,6 +27,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Denmark",
     actualScore: 91,
     stats: {
       aqi: "26 AQI (Good)",
@@ -37,6 +40,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Sweden",
     actualScore: 88,
     stats: {
       aqi: "34 AQI (Good)",
@@ -49,6 +53,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Finland",
     actualScore: 86,
     stats: {
       aqi: "42 AQI (Good)",
@@ -61,6 +66,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Netherlands",
     actualScore: 81,
     stats: {
       aqi: "48 AQI (Good)",
@@ -73,6 +79,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Austria",
     actualScore: 70,
     stats: {
       aqi: "68 AQI (Moderate)",
@@ -85,6 +92,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "Germany",
     actualScore: 67,
     stats: {
       aqi: "84 AQI (Moderate)",
@@ -97,6 +105,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "France",
     actualScore: 59,
     stats: {
       aqi: "108 AQI (Unhealthy for sensitive groups)",
@@ -109,6 +118,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
+    country: "United Kingdom",
     actualScore: 46,
     stats: {
       aqi: "142 AQI (Unhealthy for sensitive groups)",
@@ -121,6 +131,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Ireland",
     actualScore: 97,
     stats: {
       aqi: "12 AQI (Good)",
@@ -133,6 +144,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Spain",
     actualScore: 94,
     stats: {
       aqi: "21 AQI (Good)",
@@ -145,6 +157,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Australia",
     actualScore: 89,
     stats: {
       aqi: "32 AQI (Good)",
@@ -157,6 +170,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "New Zealand",
     actualScore: 87,
     stats: {
       aqi: "39 AQI (Good)",
@@ -169,6 +183,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Fiji",
     actualScore: 83,
     stats: {
       aqi: "47 AQI (Good)",
@@ -181,6 +196,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Palau",
     actualScore: 78,
     stats: {
       aqi: "56 AQI (Moderate)",
@@ -193,6 +209,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Samoa",
     actualScore: 71,
     stats: {
       aqi: "72 AQI (Moderate)",
@@ -205,6 +222,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Tonga",
     actualScore: 66,
     stats: {
       aqi: "86 AQI (Moderate)",
@@ -217,6 +235,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Vanuatu",
     actualScore: 54,
     stats: {
       aqi: "115 AQI (Unhealthy for sensitive groups)",
@@ -229,6 +248,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
+    country: "Solomon Islands",
     actualScore: 45,
     stats: {
       aqi: "148 AQI (Unhealthy for sensitive groups)",
@@ -241,6 +261,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Papua New Guinea",
     actualScore: 96,
     stats: {
       aqi: "15 AQI (Good)",
@@ -253,6 +274,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Kiribati",
     actualScore: 92,
     stats: {
       aqi: "24 AQI (Good)",
@@ -265,6 +287,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Micronesia",
     actualScore: 88,
     stats: {
       aqi: "34 AQI (Good)",
@@ -277,6 +300,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Marshall Islands",
     actualScore: 85,
     stats: {
       aqi: "43 AQI (Good)",
@@ -289,6 +313,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Canada",
     actualScore: 80,
     stats: {
       aqi: "51 AQI (Moderate)",
@@ -301,6 +326,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "United States",
     actualScore: 68,
     stats: {
       aqi: "74 AQI (Moderate)",
@@ -313,6 +339,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Mexico",
     actualScore: 65,
     stats: {
       aqi: "83 AQI (Moderate)",
@@ -325,6 +352,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Costa Rica",
     actualScore: 58,
     stats: {
       aqi: "101 AQI (Unhealthy for sensitive groups)",
@@ -337,6 +365,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Panama",
     actualScore: 51,
     stats: {
       aqi: "126 AQI (Unhealthy for sensitive groups)",
@@ -349,6 +378,7 @@ const locationsData = [
   },
   {
     continent: "North America",
+    country: "Cuba",
     actualScore: 47,
     stats: {
       aqi: "145 AQI (Unhealthy for sensitive groups)",
@@ -361,6 +391,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Jamaica",
     actualScore: 96,
     stats: {
       aqi: "12 AQI (Good)",
@@ -373,6 +404,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Belize",
     actualScore: 94,
     stats: {
       aqi: "18 AQI (Good)",
@@ -385,6 +417,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Guatemala",
     actualScore: 92,
     stats: {
       aqi: "22 AQI (Good)",
@@ -397,6 +430,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Honduras",
     actualScore: 90,
     stats: {
       aqi: "28 AQI (Good)",
@@ -409,6 +443,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Nicaragua",
     actualScore: 88,
     stats: {
       aqi: "33 AQI (Good)",
@@ -421,6 +456,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "El Salvador",
     actualScore: 86,
     stats: {
       aqi: "37 AQI (Good)",
@@ -433,6 +469,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Japan",
     actualScore: 84,
     stats: {
       aqi: "42 AQI (Good)",
@@ -445,6 +482,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Singapore",
     actualScore: 82,
     stats: {
       aqi: "46 AQI (Good)",
@@ -457,6 +495,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "South Korea",
     actualScore: 81,
     stats: {
       aqi: "49 AQI (Good)",
@@ -469,6 +508,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Taiwan",
     actualScore: 80,
     stats: {
       aqi: "50 AQI (Good)",
@@ -481,6 +521,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Israel",
     actualScore: 79,
     stats: {
       aqi: "57 AQI (Moderate)",
@@ -493,6 +534,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "United Arab Emirates",
     actualScore: 76,
     stats: {
       aqi: "63 AQI (Moderate)",
@@ -505,6 +547,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Malaysia",
     actualScore: 54,
     stats: {
       aqi: "112 AQI (Unhealthy for sensitive groups)",
@@ -517,6 +560,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
+    country: "Thailand",
     actualScore: 50,
     stats: {
       aqi: "128 AQI (Unhealthy for sensitive groups)",
@@ -529,6 +573,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "China",
     actualScore: 78,
     stats: {
       aqi: "48 AQI (Good)",
@@ -541,6 +586,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "Vietnam",
     actualScore: 74,
     stats: {
       aqi: "56 AQI (Moderate)",
@@ -553,6 +599,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "Indonesia",
     actualScore: 70,
     stats: {
       aqi: "68 AQI (Moderate)",
@@ -565,6 +612,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "Philippines",
     actualScore: 65,
     stats: {
       aqi: "77 AQI (Moderate)",
@@ -577,6 +625,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "India",
     actualScore: 52,
     stats: {
       aqi: "108 AQI (Unhealthy for sensitive groups)",
@@ -589,6 +638,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "Bangladesh",
     actualScore: 48,
     stats: {
       aqi: "121 AQI (Unhealthy for sensitive groups)",
@@ -601,6 +651,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "Pakistan",
     actualScore: 44,
     stats: {
       aqi: "136 AQI (Unhealthy for sensitive groups)",
@@ -613,6 +664,7 @@ const locationsData = [
   },
   {
     continent: "South America",
+    country: "Nepal",
     actualScore: 39,
     stats: {
       aqi: "151 AQI (Unhealthy)",
@@ -625,6 +677,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Uruguay",
     actualScore: 77,
     stats: {
       aqi: "52 AQI (Moderate)",
@@ -637,6 +690,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Chile",
     actualScore: 72,
     stats: {
       aqi: "61 AQI (Moderate)",
@@ -649,6 +703,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Argentina",
     actualScore: 68,
     stats: {
       aqi: "73 AQI (Moderate)",
@@ -661,6 +716,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Brazil",
     actualScore: 60,
     stats: {
       aqi: "91 AQI (Moderate)",
@@ -673,6 +729,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Colombia",
     actualScore: 53,
     stats: {
       aqi: "109 AQI (Unhealthy for sensitive groups)",
@@ -685,6 +742,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Ecuador",
     actualScore: 47,
     stats: {
       aqi: "123 AQI (Unhealthy for sensitive groups)",
@@ -697,6 +755,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Peru",
     actualScore: 42,
     stats: {
       aqi: "139 AQI (Unhealthy for sensitive groups)",
@@ -709,6 +768,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
+    country: "Bolivia",
     actualScore: 36,
     stats: {
       aqi: "158 AQI (Unhealthy)",
@@ -718,5 +778,135 @@ const locationsData = [
       hazards: "10 major events (10 yrs)"
     },
     explanation: "A dry, densely built basin combines unhealthy air and minimal green space with low life expectancy, severe housing costs, and frequent water and heat emergencies."
+  },
+  {
+    continent: "Europe",
+    country: "Paraguay",
+    actualScore: 93,
+    stats: {
+      aqi: "23 AQI (Good)",
+      lifeExpectancy: "82.6 yrs",
+      greenSpace: "54 m² / person",
+      costOfLiving: "31% of income",
+      hazards: "1 major event (10 yrs)"
+    },
+    explanation: "An open coastal landscape combines clean air, generous public green space, strong longevity, manageable rents, and minimal hazard exposure for a high liveability score."
+  },
+  {
+    continent: "Oceania",
+    country: "Mauritius",
+    actualScore: 73,
+    stats: {
+      aqi: "65 AQI (Moderate)",
+      lifeExpectancy: "78.1 yrs",
+      greenSpace: "24 m² / person",
+      costOfLiving: "44% of income",
+      hazards: "4 major events (10 yrs)"
+    },
+    explanation: "A growing island settlement retains moderate park access and solid life expectancy, but traffic pollution, rising housing costs, and recurring coastal hazards temper its score."
+  },
+  {
+    continent: "North America",
+    country: "Seychelles",
+    actualScore: 62,
+    stats: {
+      aqi: "89 AQI (Moderate)",
+      lifeExpectancy: "74.9 yrs",
+      greenSpace: "19 m² / person",
+      costOfLiving: "50% of income",
+      hazards: "6 major events (10 yrs)"
+    },
+    explanation: "A sprawling warm-climate corridor faces modest air-quality issues, limited greenery, and substantial rent burdens, while repeated storms and heat events reduce resilience."
+  },
+  {
+    continent: "Asia",
+    country: "South Africa",
+    actualScore: 91,
+    stats: {
+      aqi: "25 AQI (Good)",
+      lifeExpectancy: "82.4 yrs",
+      greenSpace: "41 m² / person",
+      costOfLiving: "33% of income",
+      hazards: "1 major event (10 yrs)"
+    },
+    explanation: "Mountain airflow and connected parks support clean air and active living, with high longevity and controlled housing costs; limited storm exposure has little effect on the strong result."
+  },
+  {
+    continent: "South America",
+    country: "Botswana",
+    actualScore: 69,
+    stats: {
+      aqi: "70 AQI (Moderate)",
+      lifeExpectancy: "77.0 yrs",
+      greenSpace: "21 m² / person",
+      costOfLiving: "44% of income",
+      hazards: "4 major events (10 yrs)"
+    },
+    explanation: "A temperate valley setting has moderate air quality and access to some parks, but rising rents and recurring flood or heat disruptions hold its liveability score back."
+  },
+  {
+    continent: "Africa",
+    country: "Morocco",
+    actualScore: 64,
+    stats: {
+      aqi: "82 AQI (Moderate)",
+      lifeExpectancy: "75.1 yrs",
+      greenSpace: "18 m² / person",
+      costOfLiving: "46% of income",
+      hazards: "5 major events (10 yrs)"
+    },
+    explanation: "A highland urban area benefits from breezes and neighborhood parks, but transport emissions, housing pressure, and repeated drought or storm events limit the overall score."
+  },
+  {
+    continent: "Europe",
+    country: "Ghana",
+    actualScore: 57,
+    stats: {
+      aqi: "103 AQI (Unhealthy for sensitive groups)",
+      lifeExpectancy: "72.7 yrs",
+      greenSpace: "13 m² / person",
+      costOfLiving: "52% of income",
+      hazards: "6 major events (10 yrs)"
+    },
+    explanation: "A dense industrial basin has polluted air and scarce parks, while reduced longevity, heavy rent costs, and repeated flood or heat events create a challenging profile."
+  },
+  {
+    continent: "Oceania",
+    country: "Kenya",
+    actualScore: 49,
+    stats: {
+      aqi: "130 AQI (Unhealthy for sensitive groups)",
+      lifeExpectancy: "70.2 yrs",
+      greenSpace: "8 m² / person",
+      costOfLiving: "58% of income",
+      hazards: "8 major events (10 yrs)"
+    },
+    explanation: "A fire-prone inland settlement suffers from smoky air and limited green space, with low longevity, severe housing pressure, and frequent major hazards lowering liveability."
+  },
+  {
+    continent: "North America",
+    country: "Nigeria",
+    actualScore: 40,
+    stats: {
+      aqi: "150 AQI (Unhealthy)",
+      lifeExpectancy: "67.2 yrs",
+      greenSpace: "6 m² / person",
+      costOfLiving: "63% of income",
+      hazards: "10 major events (10 yrs)"
+    },
+    explanation: "A polluted industrial valley combines unhealthy air, minimal parks, low life expectancy, unaffordable rents, and frequent climate disasters for a very low score."
+  },
+  {
+    continent: "Asia",
+    country: "Ethiopia",
+    actualScore: 63,
+    stats: {
+      aqi: "88 AQI (Moderate)",
+      lifeExpectancy: "75.0 yrs",
+      greenSpace: "17 m² / person",
+      costOfLiving: "48% of income",
+      hazards: "6 major events (10 yrs)"
+    },
+    explanation: "A crowded river city has moderate green space and reasonable longevity, but persistent pollution, costly housing, and recurring floods or heat emergencies reduce quality of life."
   },
 ];

@@ -12,6 +12,8 @@ const continentDisplay = document.getElementById("continent-display");
 
 const scoreSlider = document.getElementById("score-slider");
 const sliderValue = document.getElementById("slider-value");
+const countryGuessInput = document.getElementById("country-guess");
+const countryOptions = document.getElementById("country-options");
 const submitBtn = document.getElementById("submit-btn");
 
 const guessPanel = document.getElementById("guess-panel");
@@ -22,9 +24,22 @@ const gameScreen = document.getElementById("game-screen");
 const endScreen = document.getElementById("end-screen");
 const restartBtn = document.getElementById("restart-btn");
 
+locationsData.forEach(place => {
+  if (!place.country) {
+    throw new Error("Missing country for a mystery profile");
+  }
+  const option = document.createElement("option");
+  option.value = place.country;
+  countryOptions.appendChild(option);
+});
+
 // Update slider number live
 scoreSlider.addEventListener("input", () => {
   sliderValue.textContent = scoreSlider.value;
+});
+
+countryGuessInput.addEventListener("input", () => {
+  countryGuessInput.setCustomValidity("");
 });
 
 // Load a round
@@ -79,31 +94,46 @@ function loadRound() {
   // Reset inputs
   scoreSlider.value = 50;
   sliderValue.textContent = "50";
+  countryGuessInput.value = "";
+  countryGuessInput.setCustomValidity("");
   submitBtn.disabled = false;
   nextBtn.disabled = false;
   guessPanel.classList.remove("hidden");
   resultPanel.classList.add("hidden");
 }
 
-// Award points based only on score accuracy.
+// Award points for both score accuracy and the country guess.
 submitBtn.addEventListener("click", () => {
   if (submitBtn.disabled) return;
+  const userCountryGuess = countryGuessInput.value.trim();
+  if (!userCountryGuess) {
+    countryGuessInput.setCustomValidity("Enter a country guess.");
+    countryGuessInput.reportValidity();
+    return;
+  }
+  countryGuessInput.setCustomValidity("");
   submitBtn.disabled = true;
 
   const place = gameLocations[currentRound];
   const userScoreGuess = parseInt(scoreSlider.value, 10);
   const difference = Math.abs(place.actualScore - userScoreGuess);
-  const roundPoints = Math.max(0, 1000 - difference * 15);
+  const liveabilityPoints = Math.max(0, Math.round(500 - difference * 7.5));
+  const countryPoints =
+    userCountryGuess.toLowerCase() === place.country.toLowerCase() ? 500 : 0;
+  const roundPoints = liveabilityPoints + countryPoints;
   totalScore += roundPoints;
 
   // Update UI
   scoreDisplay.textContent = `Total Score: ${totalScore}`;
   playerRankDisplay.textContent = getPlayerRank(totalScore);
   document.getElementById("user-guess-display").textContent = `${userScoreGuess}/100`;
+  document.getElementById("country-guess-display").textContent =
+    `${userCountryGuess} → ${place.country}`;
   document.getElementById("actual-score-display").textContent = `${place.actualScore}/100`;
   document.getElementById("round-points-display").textContent = `+${roundPoints}`;
 
-  document.getElementById("geo-explanation").textContent = place.explanation;
+  document.getElementById("geo-explanation").textContent =
+    `${place.explanation} Points: ${liveabilityPoints}/500 for liveability and ${countryPoints}/500 for country.`;
 
   guessPanel.classList.add("hidden");
   resultPanel.classList.remove("hidden");
@@ -135,7 +165,7 @@ function showEndScreen() {
   document.getElementById("final-rank").textContent = getPlayerRank(totalScore);
   const scorePercentage = Math.round((totalScore / maxPossibleScore) * 100);
   document.getElementById("rank-message").textContent =
-    `You earned ${scorePercentage}% of the possible points across ${gameLocations.length} cities.`;
+    `You earned ${scorePercentage}% of the possible points across ${gameLocations.length} profiles.`;
 }
 
 function getPlayerRank(score) {
