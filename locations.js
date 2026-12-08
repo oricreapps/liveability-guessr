@@ -131,7 +131,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Ireland",
+    country: "Australia",
     actualScore: 97,
     stats: {
       aqi: "12 AQI (Good)",
@@ -144,7 +144,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Spain",
+    country: "New Zealand",
     actualScore: 94,
     stats: {
       aqi: "21 AQI (Good)",
@@ -157,7 +157,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Australia",
+    country: "Fiji",
     actualScore: 89,
     stats: {
       aqi: "32 AQI (Good)",
@@ -170,7 +170,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "New Zealand",
+    country: "Palau",
     actualScore: 87,
     stats: {
       aqi: "39 AQI (Good)",
@@ -183,7 +183,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Fiji",
+    country: "Samoa",
     actualScore: 83,
     stats: {
       aqi: "47 AQI (Good)",
@@ -196,7 +196,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Palau",
+    country: "Tonga",
     actualScore: 78,
     stats: {
       aqi: "56 AQI (Moderate)",
@@ -209,7 +209,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Samoa",
+    country: "Vanuatu",
     actualScore: 71,
     stats: {
       aqi: "72 AQI (Moderate)",
@@ -222,7 +222,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Tonga",
+    country: "Solomon Islands",
     actualScore: 66,
     stats: {
       aqi: "86 AQI (Moderate)",
@@ -235,7 +235,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Vanuatu",
+    country: "Papua New Guinea",
     actualScore: 54,
     stats: {
       aqi: "115 AQI (Unhealthy for sensitive groups)",
@@ -248,7 +248,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Solomon Islands",
+    country: "Kiribati",
     actualScore: 45,
     stats: {
       aqi: "148 AQI (Unhealthy for sensitive groups)",
@@ -261,7 +261,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Papua New Guinea",
+    country: "Canada",
     actualScore: 96,
     stats: {
       aqi: "15 AQI (Good)",
@@ -274,7 +274,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Kiribati",
+    country: "United States",
     actualScore: 92,
     stats: {
       aqi: "24 AQI (Good)",
@@ -287,7 +287,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Micronesia",
+    country: "Mexico",
     actualScore: 88,
     stats: {
       aqi: "34 AQI (Good)",
@@ -300,7 +300,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Marshall Islands",
+    country: "Costa Rica",
     actualScore: 85,
     stats: {
       aqi: "43 AQI (Good)",
@@ -313,7 +313,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Canada",
+    country: "Panama",
     actualScore: 80,
     stats: {
       aqi: "51 AQI (Moderate)",
@@ -326,7 +326,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "United States",
+    country: "Cuba",
     actualScore: 68,
     stats: {
       aqi: "74 AQI (Moderate)",
@@ -339,7 +339,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Mexico",
+    country: "Jamaica",
     actualScore: 65,
     stats: {
       aqi: "83 AQI (Moderate)",
@@ -352,7 +352,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Costa Rica",
+    country: "Belize",
     actualScore: 58,
     stats: {
       aqi: "101 AQI (Unhealthy for sensitive groups)",
@@ -365,7 +365,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Panama",
+    country: "Guatemala",
     actualScore: 51,
     stats: {
       aqi: "126 AQI (Unhealthy for sensitive groups)",
@@ -378,7 +378,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Cuba",
+    country: "Honduras",
     actualScore: 47,
     stats: {
       aqi: "145 AQI (Unhealthy for sensitive groups)",
@@ -391,7 +391,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Jamaica",
+    country: "Japan",
     actualScore: 96,
     stats: {
       aqi: "12 AQI (Good)",
@@ -404,7 +404,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Belize",
+    country: "Singapore",
     actualScore: 94,
     stats: {
       aqi: "18 AQI (Good)",
@@ -417,7 +417,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Guatemala",
+    country: "South Korea",
     actualScore: 92,
     stats: {
       aqi: "22 AQI (Good)",
@@ -430,7 +430,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Honduras",
+    country: "Taiwan",
     actualScore: 90,
     stats: {
       aqi: "28 AQI (Good)",
@@ -443,7 +443,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Nicaragua",
+    country: "Israel",
     actualScore: 88,
     stats: {
       aqi: "33 AQI (Good)",
@@ -456,7 +456,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "El Salvador",
+    country: "United Arab Emirates",
     actualScore: 86,
     stats: {
       aqi: "37 AQI (Good)",
@@ -469,7 +469,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Japan",
+    country: "Malaysia",
     actualScore: 84,
     stats: {
       aqi: "42 AQI (Good)",
@@ -482,7 +482,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Singapore",
+    country: "Thailand",
     actualScore: 82,
     stats: {
       aqi: "46 AQI (Good)",
@@ -495,7 +495,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "South Korea",
+    country: "China",
     actualScore: 81,
     stats: {
       aqi: "49 AQI (Good)",
@@ -508,7 +508,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Taiwan",
+    country: "Vietnam",
     actualScore: 80,
     stats: {
       aqi: "50 AQI (Good)",
@@ -521,7 +521,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Israel",
+    country: "Indonesia",
     actualScore: 79,
     stats: {
       aqi: "57 AQI (Moderate)",
@@ -534,7 +534,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "United Arab Emirates",
+    country: "Philippines",
     actualScore: 76,
     stats: {
       aqi: "63 AQI (Moderate)",
@@ -547,7 +547,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Malaysia",
+    country: "India",
     actualScore: 54,
     stats: {
       aqi: "112 AQI (Unhealthy for sensitive groups)",
@@ -560,7 +560,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Thailand",
+    country: "Bangladesh",
     actualScore: 50,
     stats: {
       aqi: "128 AQI (Unhealthy for sensitive groups)",
@@ -573,7 +573,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "China",
+    country: "Uruguay",
     actualScore: 78,
     stats: {
       aqi: "48 AQI (Good)",
@@ -586,7 +586,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Vietnam",
+    country: "Chile",
     actualScore: 74,
     stats: {
       aqi: "56 AQI (Moderate)",
@@ -599,7 +599,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Indonesia",
+    country: "Argentina",
     actualScore: 70,
     stats: {
       aqi: "68 AQI (Moderate)",
@@ -612,7 +612,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Philippines",
+    country: "Brazil",
     actualScore: 65,
     stats: {
       aqi: "77 AQI (Moderate)",
@@ -625,7 +625,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "India",
+    country: "Colombia",
     actualScore: 52,
     stats: {
       aqi: "108 AQI (Unhealthy for sensitive groups)",
@@ -638,7 +638,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Bangladesh",
+    country: "Ecuador",
     actualScore: 48,
     stats: {
       aqi: "121 AQI (Unhealthy for sensitive groups)",
@@ -651,7 +651,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Pakistan",
+    country: "Peru",
     actualScore: 44,
     stats: {
       aqi: "136 AQI (Unhealthy for sensitive groups)",
@@ -664,7 +664,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Nepal",
+    country: "Bolivia",
     actualScore: 39,
     stats: {
       aqi: "151 AQI (Unhealthy)",
@@ -677,7 +677,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Uruguay",
+    country: "Mauritius",
     actualScore: 77,
     stats: {
       aqi: "52 AQI (Moderate)",
@@ -690,7 +690,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Chile",
+    country: "Seychelles",
     actualScore: 72,
     stats: {
       aqi: "61 AQI (Moderate)",
@@ -703,7 +703,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Argentina",
+    country: "South Africa",
     actualScore: 68,
     stats: {
       aqi: "73 AQI (Moderate)",
@@ -716,7 +716,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Brazil",
+    country: "Botswana",
     actualScore: 60,
     stats: {
       aqi: "91 AQI (Moderate)",
@@ -729,7 +729,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Colombia",
+    country: "Morocco",
     actualScore: 53,
     stats: {
       aqi: "109 AQI (Unhealthy for sensitive groups)",
@@ -742,7 +742,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Ecuador",
+    country: "Ghana",
     actualScore: 47,
     stats: {
       aqi: "123 AQI (Unhealthy for sensitive groups)",
@@ -755,7 +755,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Peru",
+    country: "Kenya",
     actualScore: 42,
     stats: {
       aqi: "139 AQI (Unhealthy for sensitive groups)",
@@ -768,7 +768,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Bolivia",
+    country: "Nigeria",
     actualScore: 36,
     stats: {
       aqi: "158 AQI (Unhealthy)",
@@ -781,7 +781,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
-    country: "Paraguay",
+    country: "Ireland",
     actualScore: 93,
     stats: {
       aqi: "23 AQI (Good)",
@@ -794,7 +794,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Mauritius",
+    country: "Micronesia",
     actualScore: 73,
     stats: {
       aqi: "65 AQI (Moderate)",
@@ -807,7 +807,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Seychelles",
+    country: "Nicaragua",
     actualScore: 62,
     stats: {
       aqi: "89 AQI (Moderate)",
@@ -820,7 +820,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "South Africa",
+    country: "Pakistan",
     actualScore: 91,
     stats: {
       aqi: "25 AQI (Good)",
@@ -833,7 +833,7 @@ const locationsData = [
   },
   {
     continent: "South America",
-    country: "Botswana",
+    country: "Paraguay",
     actualScore: 69,
     stats: {
       aqi: "70 AQI (Moderate)",
@@ -846,7 +846,7 @@ const locationsData = [
   },
   {
     continent: "Africa",
-    country: "Morocco",
+    country: "Ethiopia",
     actualScore: 64,
     stats: {
       aqi: "82 AQI (Moderate)",
@@ -859,7 +859,7 @@ const locationsData = [
   },
   {
     continent: "Europe",
-    country: "Ghana",
+    country: "Spain",
     actualScore: 57,
     stats: {
       aqi: "103 AQI (Unhealthy for sensitive groups)",
@@ -872,7 +872,7 @@ const locationsData = [
   },
   {
     continent: "Oceania",
-    country: "Kenya",
+    country: "Marshall Islands",
     actualScore: 49,
     stats: {
       aqi: "130 AQI (Unhealthy for sensitive groups)",
@@ -885,7 +885,7 @@ const locationsData = [
   },
   {
     continent: "North America",
-    country: "Nigeria",
+    country: "El Salvador",
     actualScore: 40,
     stats: {
       aqi: "150 AQI (Unhealthy)",
@@ -898,7 +898,7 @@ const locationsData = [
   },
   {
     continent: "Asia",
-    country: "Ethiopia",
+    country: "Nepal",
     actualScore: 63,
     stats: {
       aqi: "88 AQI (Moderate)",
