@@ -272,31 +272,6 @@ h2 {
 }
 
 .panel { padding-top: 21px; }
-.region-badge {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-bottom: 18px;
-  padding: 11px 13px;
-  border: 1px solid #dceafb;
-  border-radius: 10px;
-  background: linear-gradient(110deg, #f3f8ff, #f8fbff);
-  color: #385e80;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.region-icon {
-  width: 25px;
-  height: 25px;
-  display: grid;
-  place-items: center;
-  border-radius: 8px;
-  background: #e4f0ff;
-  color: #2878df;
-  font-size: 16px;
-}
-
 .score-question { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .score-question label, .factor-label { color: #385875; font-size: 12px; font-weight: 650; }
 .country-question {

@@ -8,7 +8,6 @@ const scoreDisplay = document.getElementById("score-display");
 const playerRankDisplay = document.getElementById("player-rank-display");
 const statsGrid = document.getElementById("stats-grid");
 const poolCount = document.getElementById("pool-count");
-const continentDisplay = document.getElementById("continent-display");
 
 const scoreSlider = document.getElementById("score-slider");
 const sliderValue = document.getElementById("slider-value");
@@ -54,7 +53,6 @@ function loadRound() {
   if (!place.continent) {
     throw new Error("Missing region for a mystery profile");
   }
-  continentDisplay.textContent = `Region: ${place.continent}`;
 
   const statCards = [
     { icon: "◉", label: "Air Quality (Avg AQI)", value: place.stats.aqi },
